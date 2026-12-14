@@ -1,0 +1,18 @@
+{"boxes": [
+  {"name": "01_mew_ex", "box": [104, 170, 297, 454]},
+  {"name": "02_charizard_cd_promo", "box": [306, 160, 489, 442]},
+  {"name": "03_charizard_g_lvx", "box": [489, 163, 670, 442]},
+  {"name": "04_charizard_neo2", "box": [674, 178, 844, 447]},
+  {"name": "05_giratina_v", "box": [846, 180, 1017, 452]},
+  {"name": "06_pikachu_ar", "box": [93, 453, 274, 747]},
+  {"name": "07_reshiram_ex", "box": [280, 453, 471, 737]},
+  {"name": "08_rockets_mewtwo_ex", "box": [469, 446, 650, 727]},
+  {"name": "09_mewtwo_half_deck", "box": [650, 453, 828, 730]},
+  {"name": "10_umbreon_ex", "box": [826, 460, 1007, 737]},
+  {"name": "11_gengar_mimikyu_gx", "box": [86, 748, 284, 1060]},
+  {"name": "12_charizard_ex", "box": [283, 748, 472, 1042]},
+  {"name": "13_latios", "box": [468, 753, 657, 1042]},
+  {"name": "14_poliwhirl", "box": [658, 753, 850, 1047]},
+  {"name": "15_wartortle", "box": [850, 743, 1042, 1042]},
+  {"name": "LO_pikachu_team_japan", "box": [456, 1073, 642, 1382]}
+]}
